@@ -3,7 +3,7 @@ from googleapiclient.discovery import build
 import yt_dlp
 import os
 
-BOT_TOKEN = "7780601513:AAHB8-8f-hS7HxmSjDGvYUsIvMWm2LMaKOU"
+BOT_TOKEN = "8265236723:AAEgHSQO2alE_a-0MBBiJBKqg0gJAcsevN8"
 YOUTUBE_API_KEY = "AIzaSyC_-whq2DkWrHaXQpCrrV4zIJlOapOyTeI "
 
 # Search YouTube
